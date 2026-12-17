@@ -1,0 +1,11 @@
+name: teste
+on: [push, workflow_dispatch]
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
+  windows:
+    runs-on: windows-latest
+    steps:
+      - run: echo ok
